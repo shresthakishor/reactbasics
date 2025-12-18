@@ -1,0 +1,11 @@
+.hero{
+    width: 1920;
+    height: 1080;
+}
+
+.hero img
+{
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}

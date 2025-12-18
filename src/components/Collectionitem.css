@@ -1,0 +1,24 @@
+.collection_item
+{
+    margin-top: 126px;
+    padding: 0 64px;
+    display: flex;
+    gap: 20px;
+}
+
+.rightCollection
+{
+   display: flex;
+   flex-direction: column;
+   gap:20px;
+}
+
+.rightTop
+{
+    height: 320px;
+}
+
+.rightBottom
+{
+    height: 320px;
+}

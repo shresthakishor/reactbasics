@@ -1,0 +1,42 @@
+.feature_products
+{
+    margin-top: 126px;
+    padding: 0 64px;
+}
+
+.feature_top
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+h1.feature_title
+{
+    font-size: 46px;
+    font-weight: 700;
+}
+
+.view_all
+{
+    font-size: 24px;
+}
+
+.product_card
+{
+    padding-top: 45px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.cardTitle h2
+{
+    font-size: 36px;
+    padding: 15px 0 10px 0;
+}
+
+span.price
+{
+    color: #6995B1;
+    font-size: 32px;
+}

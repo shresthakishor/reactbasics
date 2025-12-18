@@ -1,32 +1,25 @@
+import { CiHeart, CiShoppingCart, CiUser } from "react-icons/ci"
+import { LiaSearchSolid } from "react-icons/lia"
+
+
 function Header()
 {
     return(
             <>
-                <div className="header">
-                    <div className="navbar">
-                         <div className="logo">
-                    <a href="#">Company Logo</a>
-                   </div>
-
-                   <div className="links">
-                        <a href="#">Home</a>
-                        <a href="#">About</a>
-                        <a href="#">Services</a>
-                        <a href="#">Contact</a>
-                   </div>
+              <div className="top-header">
+                    <div className="phone">
+                        Let's talk! <strong>+57 444 11 00 35</strong>
                     </div>
-
-                    <div className="hero">
-                            <div className="heroContent">
-                                <div className="heroTitle">
-                                    <h1.titleTop>Lessons and insights</h1.titleTop>
-                                </div>
-                                <div className="heroImage">
-                                    Hero Image
-                                </div>
-                            </div>
+                    <div className="shipping">
+                        Free shipping on a purchase value of $200
                     </div>
-                </div>
+                    <div className="icons">
+                       <CiUser className="icon"/>
+                       <CiShoppingCart className="icon"/>
+                       <CiHeart className="icon"/>
+                       <LiaSearchSolid className="icon"/>
+                    </div>
+              </div>
             </>
     )
 }
