@@ -4,8 +4,34 @@ import Card1 from '../assets/images/Books_7.png'
 import Card2 from '../assets/images/Books_6.png'
 import Card3 from '../assets/images/Books_4.png'
 import Card4 from '../assets/images/Books_2.png'
+import { ProductCards } from './ProductCards'
+
 
 export function Featured(){
+    const productValues ={
+        image : Card1,
+        title: "Full Sleeve Tshirt",
+        price: 40.00
+    }
+
+    const productValues1 ={
+        image: Card2,
+        title: "Volunteer Half Blue",
+        price: 38.00
+    }
+
+    const productValues2 ={
+        image: Card3,
+        title: "Double Yellow Shirt",
+        price: 44.00
+    }
+
+    const productValues3 ={
+        image: Card4,
+        title: "Long Belly Gray Pant",
+        price: 33.00
+    }
+
     return(
         <>
             <div className="feature_products">
@@ -18,64 +44,15 @@ export function Featured(){
                             <FaArrowRightLong/>
                             </a></span>
                     </div>
-                </div>
+                </div> 
+            </div>
 
-                <div className="product_card">
-                        <div className="card_container">
-                            <div className="cardImage">
-                               <img src={Card1} alt="" />
-                            </div>
-
-                            <div className="cardTitle">
-                                <h2>Full Sleeve Cover Shirt</h2>
-                            </div>
-
-                            <div className="price">
-                                <span className='price'>$40.00</span>
-                            </div>
-                        </div>
-
-                         <div className="card_container">
-                            <div className="cardImage">
-                               <img src={Card2} alt="" />
-                            </div>
-
-                            <div className="cardTitle">
-                                <h2>Full Sleeve Cover Shirt</h2>
-                            </div>
-
-                            <div className="price">
-                                <span className='price'>$38.00</span>
-                            </div>
-                        </div>
-
-                         <div className="card_container">
-                            <div className="cardImage">
-                               <img src={Card3} alt="" />
-                            </div>
-
-                            <div className="cardTitle">
-                                <h2>Full Sleeve Cover Shirt</h2>
-                            </div>
-
-                            <div className="price">
-                                <span className='price'>$44.00</span>
-                            </div>
-                        </div>
-
-                         <div className="card_container">
-                            <div className="cardImage">
-                               <img src={Card4} alt="" />
-                            </div>
-
-                            <div className="cardTitle">
-                                <h2>Full Sleeve Cover Shirt</h2>
-                            </div>
-
-                            <div className="price">
-                                <span className='price'>$33.00</span>
-                            </div>
-                        </div>
+            <div className="products">
+                <div className="cards">
+                    <ProductCards value={productValues}/>
+                    <ProductCards value={productValues1}/>
+                    <ProductCards value={productValues2}/>
+                    <ProductCards value={productValues3}/>
                 </div>
             </div>
         </>

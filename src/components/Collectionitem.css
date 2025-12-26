@@ -1,6 +1,7 @@
 .collection_item
 {
     margin-top: 126px;
+    width: 96%;
     padding: 0 64px;
     display: flex;
     gap: 20px;
